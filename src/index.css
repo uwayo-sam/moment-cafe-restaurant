@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 197 160 89;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    position: relative;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight font-bold outline-none;
+  }
+}
+
+@layer components {
+  .container {
+    @apply px-6 mx-auto max-w-7xl;
+  }
+
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center px-10 py-4 bg-primary text-black font-sans font-bold uppercase tracking-widest text-xs transition-all duration-500 overflow-hidden hover:shadow-[0_0_30px_rgba(197,160,89,0.3)] active:scale-95;
+  }
+
+  .btn-outline {
+    @apply relative inline-flex items-center justify-center px-10 py-4 border border-primary/30 text-primary font-sans font-bold uppercase tracking-widest text-xs transition-all duration-500 hover:border-primary hover:bg-primary/5 active:scale-95;
+  }
+
+  .luxury-card {
+    @apply bg-secondary border border-white/5 p-8 transition-all duration-500 hover:border-primary/30 hover:-translate-y-1;
+  }
+
+  .bento-card {
+    @apply bg-secondary/50 backdrop-blur-xl rounded-[40px] border border-white/5 p-10 transition-all duration-700 hover:border-primary/20 hover:bg-secondary;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(197, 160, 89, 0.3);
+  }
+
+  .glass-pannel {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/10;
+  }
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-muted hover:bg-primary/50 transition-colors;
+}

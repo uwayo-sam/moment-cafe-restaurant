@@ -1,0 +1,331 @@
+{
+  "name": "Moment Cafe & Restaurant",
+  "slug": "moment-cafe-restaurant",
+  "category": "Restaurant",
+  "bizType": "restaurant",
+  "tagline": "Authentic Somali cuisine & specialty coffee in the heart of Kigali",
+  "description": "Moment Cafe & Restaurant serves authentic Somali cuisine with great flavors at affordable prices. Located on the 2nd floor of TONA House on KN 59 St in Kigali, we offer a cozy dining experience featuring meat-loaded biriyani, specialty coffee, and a variety of African dishes. Open daily from 8am to 10pm, we welcome dine-in guests, takeaway orders, and delivery. Our restaurant is known for its trendy yet casual atmosphere, great coffee, and unforgettable tasty food.",
+  "priceRange": "$$",
+  "phone": "0798 693 939",
+  "address": "2nd Floor, 3325+W8M Opp Gloria Hotel, TONA House, KN 59 St, Kigali",
+  "lat": "-1.9476562",
+  "lng": "30.0582632",
+  "mapEmbed": "https://maps.google.com/maps?q=-1.9476562,30.0582632&z=15&output=embed",
+  "hours": [
+    { "day": "Tuesday", "time": "8 am–10 pm" },
+    { "day": "Wednesday", "time": "8 am–10 pm" },
+    { "day": "Thursday", "time": "8 am–10 pm" },
+    { "day": "Friday", "time": "8 am–10 pm" },
+    { "day": "Saturday", "time": "8 am–10 pm" },
+    { "day": "Sunday", "time": "8 am–10 pm" },
+    { "day": "Monday", "time": "8 am–10 pm" }
+  ],
+  "hoursOpen": "8 am–10 pm",
+  "photos": {
+    "hero": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepx9KOeRlCYD2IeuQho0Kg0pqwosz8Ws1VtuXVhxr2fGLfrtlmg-Jg3cZLBToJi1WE9je_EaXkKax7hU99uol2s5f-3bGPYLQ_TiFBJQqJXUH4iG90i_oLOVitYSkMkgmECNtopUQ=w1600-h1067-k-no",
+    "food": [
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweowzxt9NhlHobOjDdy_5SlMSU3Z5_srt_JvH491_d_ZhHzdpJzJAQNozHskqcI3r2l-JMSFHUUpxTMyTLT6ri9WO-Ib8wqZG8mjP_a4M1ec4kgfj0E28dK3TOvtU8fp1akAXXaO=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU6awFPlVdsVtMTvrcAvA_aftzoLZ1iOgtRCgyDBAZjfsnQIFb6vtiIj0Bh6dTw5_UII2eVrah7T1q-1L2R5WbMCcbVWR2SFB6JNHmdzpuh3_7M1411bEe-iUUmJPujBqXtTjWxg=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqOfbii9d6fJfQzs_MTQmgWu84eevXA7g7SV1z48a-Ww3HRfeH_Il6mbaSIeqtC0E3_wMBRhzHGTxtQE06s5TdXplEWf1yCuFcmWfF7epB2vGrWggdVKqgBitUG3ttxvSKdBJ04MA=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerO1n7GQgsAY8zumfwJZNHuvv_NYOfFkwnWwyHQrxKgsolSOaCiW6WzXHWCBUpj1UfUJ46EqjFD8qkHnBWPGtwezuznnWwaPctORDsKNlOVYJ3q7VGGWcz1J5ZkLgN22zBz7WPCbpQQ41U=w1600-h1067-k-no"
+    ],
+    "interior": [
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepgS0T_z-8RdOs-CM8NvSmaDCFwPscx3IUi7Hp_YkSQktgizXwMhBk-E5Z5_Bt2dzrgARmA4LB47X66vFySWSzHQSfGgs5kmutlyvELjSGt0Udn84qv6aJV8y1haHc-vOhP0dps7A=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweojKVTE0HvUVgCoPwlOKrcAZ71I4wmGrex9TSFJA9rFmvMNGsCVp2H6a7JY8SUWtMVz7mPwz9-BA8ymSY1YqSzB4ZSOVptL0UdA_qHKNOTVgZmDDuwb1rGsEQkVb9QT0UUhUuzpIw=w1600-h1067-k-no"
+    ],
+    "exterior": [],
+    "all": [
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepx9KOeRlCYD2IeuQho0Kg0pqwosz8Ws1VtuXVhxr2fGLfrtlmg-Jg3cZLBToJi1WE9je_EaXkKax7hU99uol2s5f-3bGPYLQ_TiFBJQqJXUH4iG90i_oLOVitYSkMkgmECNtopUQ=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweowzxt9NhlHobOjDdy_5SlMSU3Z5_srt_JvH491_d_ZhHzdpJzJAQNozHskqcI3r2l-JMSFHUUpxTMyTLT6ri9WO-Ib8wqZG8mjP_a4M1ec4kgfj0E28dK3TOvtU8fp1akAXXaO=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU6awFPlVdsVtMTvrcAvA_aftzoLZ1iOgtRCgyDBAZjfsnQIFb6vtiIj0Bh6dTw5_UII2eVrah7T1q-1L2R5WbMCcbVWR2SFB6JNHmdzpuh3_7M1411bEe-iUUmJPujBqXtTjWxg=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepgS0T_z-8RdOs-CM8NvSmaDCFwPscx3IUi7Hp_YkSQktgizXwMhBk-E5Z5_Bt2dzrgARmA4LB47X66vFySWSzHQSfGgs5kmutlyvELjSGt0Udn84qv6aJV8y1haHc-vOhP0dps7A=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep-1sEvv1_tFUlZkiCplQTfgDSD0AkZUmQRlXTeCPYMOBhXG-iFFOKk3vvNqXTJ2m74B_yhiL2vtFCTzpv1hPEMyWMjv5jl5QNSr86U0Afo-pwgfpSUVlZ_Weab1ZCUp_SelnuG=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoO4U2NHjoLCmxuOJ3DoE6enKi2rPcpCGqAc7UaTwzjRTJQ-tTchpYn2dVl0dMYYf83pq4DPwYaJoSzE3bQzz7T1CuEKhCqS__Y_m4OzIkN_eo4m40LcaF-BA_Oo_KqcXqoft_AsA=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep0NDke6bCzq4Bf2qBh-lUIgkQZ1tKR38aF2gy6UbMkKch1MLhNYnrLolIzSpRBL4rQMBUs9KTjT5yOBLATDONFqUWnlUBxtdahm9ZhdAIrm6mDbNOTvIRe6BGx0MwDx6S-yjGC=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweojKVTE0HvUVgCoPwlOKrcAZ71I4wmGrex9TSFJA9rFmvMNGsCVp2H6a7JY8SUWtMVz7mPwz9-BA8ymSY1YqSzB4ZSOVptL0UdA_qHKNOTVgZmDDuwb1rGsEQkVb9QT0UUhUuzpIw=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepGPoK65USl_pK0D1bMAHbAJkc-vmdy86T9EKLPQBTFjupJLnIj92n1XuC0a_NW1mQDkh7V-84nZYzhdmoN85qRWtTq0IRZSI6nuZDocRfMmAqcC5DNPS7iJJ5P1Wv4-S9xcY8nsw=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepGzQRgM6ZPrr_dYSJKTER0LDZL8vTHBzatHaLgBBC220RCjWiOApPaEm9lpO2uAegw3GVo3KS9ubglsXOkDID5-cxspNoAwI-nnHEm-Ay0-BUArAmHPiigSgILHHxfZHdVJn6x6A=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer7k7SI5jwpDFUnp44uQTjkCdsmH8EI8krz41ITZUsGXcrpnXxzhcM-0i7dgJXjBKX-WKtPaPiuEEOFhpfmWJwzOJAuavRFy9R4xowRg5L68r8XVPLXSnJblrHwf2bmk0QLlM64=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqK_1IoLf3YDppP9tNH8VMpvvkiAyjEw4d7UXjGpTaheuQuMvPrg21wXwMoxhb3GQeIKPmxMvnDRydqNoUMZrj9T5wmrmPCwOohdqIfe2WH7qmZIHdwikBvXhIpcoJurREn-zw=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq5icnliXoIqwCWZoo9TzlkLSS3TA9ZEk8dikInwR7KsT99DMTXg00MQwtkRY7n3kyQ85ZDRa0gFBJ9_xzpFH5py-zuv7383SfDkFz1ffo4j2ze6FU_Tn-dzXviHj4DSQoijX4=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqhKwkOx_vnlAqXGYwMnjuqAgCHmfb82uotA4BAQEyp2EFBMbDEl1_5U6SxDQJjjJCeZsL6daPbfXiaz3Ptqdjej5rf8X0Lh7xSxD2zSipR1QhO5O9FV7CjV6vtuFx9SjkLvbs=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweol44qj5WSFwuUHxM5VwQvqCdNH5oWqnry8GNq2Pp8HUph7bqzLUqV5uCdJ9mUdRiNOh7XS9swGiNcMw5bASzewiXgoiWYOO31iRXIwa2dWxDucfq4tDAOjNm9QkkCJuJD8wAKE=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqOfbii9d6fJfQzs_MTQmgWu84eevXA7g7SV1z48a-Ww3HRfeH_Il6mbaSIeqtC0E3_wMBRhzHGTxtQE06s5TdXplEWf1yCuFcmWfF7epB2vGrWggdVKqgBitUG3ttxvSKdBJ04MA=w1600-h1067-k-no",
+      "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerO1n7GQgsAY8zumfwJZNHuvv_NYOfFkwnWwyHQrxKgsolSOaCiW6WzXHWCBUpj1UfUJ46EqjFD8qkHnBWPGtwezuznnWwaPctORDsKNlOVYJ3q7VGGWcz1J5ZkLgN22zBz7WPCbpQQ41U=w1600-h1067-k-no"
+    ]
+  },
+  "logo": null,
+  "menu": {
+    "available": true,
+    "source": "Prices from customer Instagram review (@onijekujelagos) + Kigali restaurant averages",
+    "currency": "RWF",
+    "sections": [
+      {
+        "title": "Signature Dishes",
+        "items": [
+          {
+            "name": "Somali Meat-Loaded Biriyani",
+            "description": "Our signature dish - fragrant basmati rice layered with tender, spiced meat and aromatic herbs",
+            "price": 8000,
+            "image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweowzxt9NhlHobOjDdy_5SlMSU3Z5_srt_JvH491_d_ZhHzdpJzJAQNozHskqcI3r2l-JMSFHUUpxTMyTLT6ri9WO-Ib8wqZG8mjP_a4M1ec4kgfj0E28dK3TOvtU8fp1akAXXaO=w1600-h1067-k-no",
+            "tags": ["halal", "signature", "popular"]
+          },
+          {
+            "name": "Fish Biryani",
+            "description": "Delicate fish biryani with aromatic spices and fresh herbs",
+            "price": 8000,
+            "image": null,
+            "tags": ["halal", "popular"]
+          },
+          {
+            "name": "Chicken Biryani",
+            "description": "Fragrant basmati rice with tender chicken and aromatic spices",
+            "price": 6000,
+            "image": null,
+            "tags": ["halal", "popular"]
+          },
+          {
+            "name": "African Food Platters",
+            "description": "A selection of traditional African dishes showcasing local flavors",
+            "price": 7000,
+            "image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoU6awFPlVdsVtMTvrcAvA_aftzoLZ1iOgtRCgyDBAZjfsnQIFb6vtiIj0Bh6dTw5_UII2eVrah7T1q-1L2R5WbMCcbVWR2SFB6JNHmdzpuh3_7M1411bEe-iUUmJPujBqXtTjWxg=w1600-h1067-k-no",
+            "tags": ["traditional", "popular"]
+          }
+        ]
+      },
+      {
+        "title": "Main Courses",
+        "items": [
+          {
+            "name": "Chicken Spaghetti",
+            "description": "Spaghetti tossed with seasoned chicken and vegetables",
+            "price": 5000,
+            "image": null,
+            "tags": ["halal"]
+          },
+          {
+            "name": "Chicken Wings",
+            "description": "Spicy grilled chicken wings served with dipping sauce",
+            "price": 5000,
+            "image": null,
+            "tags": ["halal", "popular"]
+          },
+          {
+            "name": "Egg Fried Rice",
+            "description": "Wok-fried rice with eggs, vegetables, and soy sauce",
+            "price": 4000,
+            "image": null,
+            "tags": ["halal", "vegetarian-option"]
+          },
+          {
+            "name": "Grilled Meat Platter",
+            "description": "Assorted grilled meats served with rice and salad",
+            "price": 10000,
+            "image": null,
+            "tags": ["halal"]
+          },
+          {
+            "name": "Beef Biriyani",
+            "description": "Rich and flavorful biriyani with tender beef",
+            "price": 8000,
+            "image": null,
+            "tags": ["halal", "signature"]
+          },
+          {
+            "name": "Paella",
+            "description": "Spanish-inspired rice dish with seafood and vegetables",
+            "price": 9000,
+            "image": null,
+            "tags": []
+          }
+        ]
+      },
+      {
+        "title": "Sides & Salads",
+        "items": [
+          {
+            "name": "Fresh Salads",
+            "description": "Crisp garden salads with fresh vegetables and dressing",
+            "price": 3000,
+            "image": null,
+            "tags": ["vegetarian"]
+          },
+          {
+            "name": "Steamed Cabbage",
+            "description": "Lightly seasoned steamed cabbage",
+            "price": 2500,
+            "image": null,
+            "tags": ["vegetarian"]
+          },
+          {
+            "name": "French Fries",
+            "description": "Crispy golden fries",
+            "price": 2500,
+            "image": null,
+            "tags": ["vegetarian"]
+          },
+          {
+            "name": "Rice",
+            "description": "Steamed basmati rice",
+            "price": 2000,
+            "image": null,
+            "tags": ["vegetarian"]
+          }
+        ]
+      },
+      {
+        "title": "Coffee & Tea",
+        "items": [
+          {
+            "name": "Specialty Coffee",
+            "description": "Premium brewed coffee from carefully selected beans",
+            "price": 2500,
+            "image": null,
+            "tags": ["signature", "popular"]
+          },
+          {
+            "name": "Cappuccino",
+            "description": "Classic Italian-style cappuccino with steamed milk foam",
+            "price": 3000,
+            "image": null,
+            "tags": ["popular"]
+          },
+          {
+            "name": "Somali Tea (Shaah)",
+            "description": "Traditional spiced tea with cardamom, cinnamon, and cloves",
+            "price": 1500,
+            "image": null,
+            "tags": ["traditional", "signature"]
+          },
+          {
+            "name": "Tea Selection",
+            "description": "Variety of premium teas to choose from",
+            "price": 1500,
+            "image": null,
+            "tags": []
+          }
+        ]
+      },
+      {
+        "title": "Beverages",
+        "items": [
+          {
+            "name": "Fresh Smoothies",
+            "description": "Blended fruit smoothies - banana, avocado, mango & more",
+            "price": 5000,
+            "image": null,
+            "tags": ["popular"]
+          },
+          {
+            "name": "Fresh Juices",
+            "description": "Freshly squeezed fruit juices",
+            "price": 3000,
+            "image": null,
+            "tags": ["popular"]
+          },
+          {
+            "name": "Mango Juice",
+            "description": "Sweet and refreshing mango juice",
+            "price": 3000,
+            "image": null,
+            "tags": []
+          },
+          {
+            "name": "Passion Fruit Juice",
+            "description": "Tangy and tropical passion fruit juice",
+            "price": 3000,
+            "image": null,
+            "tags": []
+          },
+          {
+            "name": "Banana Avocado Smoothie",
+            "description": "Creamy blend of banana and avocado",
+            "price": 5000,
+            "image": null,
+            "tags": ["popular"]
+          },
+          {
+            "name": "Soft Drinks",
+            "description": "Selection of bottled soft drinks",
+            "price": 1500,
+            "image": null,
+            "tags": []
+          }
+        ]
+      },
+      {
+        "title": "Desserts",
+        "items": [
+          {
+            "name": "Halwa",
+            "description": "Traditional Somali sweet dessert with cardamom and nuts",
+            "price": 2500,
+            "image": null,
+            "tags": ["traditional"]
+          },
+          {
+            "name": "Chocolate Cake",
+            "description": "Rich chocolate cake slice",
+            "price": 3500,
+            "image": null,
+            "tags": ["popular"]
+          },
+          {
+            "name": "Ice Cream",
+            "description": "Scoops of assorted ice cream flavors",
+            "price": 2500,
+            "image": null,
+            "tags": []
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "items": [
+      {
+        "author": "Mohamed Rashid",
+        "rating": 5,
+        "text": "Halal Food Here! Great food meets Great Prices. It's cheap, tasty, and authentic Somali cuisine at the heart of Kigali Business Center.",
+        "time": "2 years ago",
+        "reply": "Thank you so much for your amazing feedback and review! We are thrilled you had a great time and a wonderful experience at Moment Cafe & Restaurant. Our staff works hard to create memorable moments for all our customers, and it is always rewarding to hear that we are succeeding."
+      },
+      {
+        "author": "Zaiisha",
+        "rating": 5,
+        "text": "Somali style meat loaded biriyani. The food is very very tasty.. i love it..",
+        "time": "2 years ago",
+        "reply": "Welcome back customer to Moment restaurant. We are glad to hear that you enjoyed our food, our staff will make sure your next visit is just as wonderful as your first visit. Remember our food is unforgettably tasty 😋😋"
+      },
+      {
+        "author": "Amu Mudenda",
+        "rating": 5,
+        "text": "Had an awesome lunch after 7 days of my stay in Kigali, Moments restaurant brought moments of African food.",
+        "time": "a year ago",
+        "reply": "Thank you for the feedback. we appreciate it. At Moment Restaurant our customers are treated very highly."
+      }
+    ],
+    "ratingBreakdown": [
+      { "stars": 5, "count": 33 },
+      { "stars": 4, "count": 3 },
+      { "stars": 3, "count": 0 },
+      { "stars": 2, "count": 0 },
+      { "stars": 1, "count": 3 }
+    ]
+  },
+  "rating": "4.6",
+  "reviewCount": "39",
+  "amenities": ["Toilet", "Wheelchair-accessible car park", "Wheelchair-accessible toilet"],
+  "highlights": ["Great coffee", "Great dessert", "Great tea selection"],
+  "accessibility": ["Wheelchair-accessible car park", "Wheelchair-accessible toilet"],
+  "atmosphere": ["Casual", "Cosy", "Quiet", "Romantic", "Trendy"],
+  "payments": ["Credit cards", "Debit cards", "NFC mobile payments"],
+  "serviceOptions": ["Dine-in", "Outdoor seating", "No-contact delivery", "Delivery", "Takeaway", "Kerbside pickup"],
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/p/Moment-cafe-Restaurant-61553426932189/",
+    "instagram": "https://www.instagram.com/reel/DVi_byOkluq/"
+  },
+  "updates": [],
+  "sourcesUsed": ["google-maps", "google-kp", "google-images", "facebook"],
+  "deepScrapedAt": "2026-04-07T06:00:00.000Z"
+}
